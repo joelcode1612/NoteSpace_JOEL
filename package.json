@@ -1,0 +1,17 @@
+{
+  "name": "notespace",
+  "version": "1.0.0",
+  "description": "NoteSpace File Management System",
+  "private": true,
+  "scripts": {
+    "frontend": "npm --prefix frontend run dev",
+    "backend": "npm --prefix backend run dev",
+    "dev": "concurrently --kill-others-on-fail npm:frontend npm:backend",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test",
+    "start": "npm --prefix backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
